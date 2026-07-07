@@ -1,7 +1,6 @@
 const router = require("express").Router();
 const crypto = require("crypto");
 const { connect } = require("../db");
-// const { connect: connectRedis } = require("../redis");
 
 router.post("/users", async (req, res) => {
   const { email, password } = req.body;
@@ -80,10 +79,6 @@ router.get("/connect", async (req, res) => {
     }
 
     const accessToken = crypto.randomUUID();
-    // const redis = await connectRedis();
-    // await redis.set(`auth_${accessToken}`, user._id.toString(), {
-    //   EX: 24 * 60 * 60,
-    // });
 
     res.status(200).json({ token: accessToken });
   } catch (err) {
