@@ -1,0 +1,33 @@
+{
+  "name": "dead-drop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jrosmanov/Dead-Drop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jrosmanov/Dead-Drop/issues"
+  },
+  "homepage": "https://github.com/jrosmanov/Dead-Drop#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.4.0",
+    "redis": "^6.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "mongodb-memory-server": "^11.2.0"
+  }
+}
